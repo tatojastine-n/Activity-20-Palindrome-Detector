@@ -1,0 +1,7 @@
+C:\Users\HP\source\repos\Palindrome Detector\bin\Debug\Palindrome Detector.exe.config
+C:\Users\HP\source\repos\Palindrome Detector\bin\Debug\Palindrome Detector.exe
+C:\Users\HP\source\repos\Palindrome Detector\bin\Debug\Palindrome Detector.pdb
+C:\Users\HP\source\repos\Palindrome Detector\obj\Debug\Palindrome Detector.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\Palindrome Detector\obj\Debug\Palindrome Detector.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\Palindrome Detector\obj\Debug\Palindrome Detector.exe
+C:\Users\HP\source\repos\Palindrome Detector\obj\Debug\Palindrome Detector.pdb
